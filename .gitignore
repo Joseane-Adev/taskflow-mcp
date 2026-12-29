@@ -1,0 +1,17 @@
+# Banco de dados SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos de configuração
+.env
+
+.mcp.json
