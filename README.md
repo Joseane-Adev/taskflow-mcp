@@ -1,14 +1,8 @@
 # 🚀 Gerenciador de Tarefas com Python e MCP
 
-<p align="center">
-  **Gerenciando tarefas por meio de um agente de Inteligência Artificial.**
-</p>
+\<p align="center">   \<strong>Gerenciando tarefas por meio de um agente de Inteligência Artificial.\</strong> \</p>
 
-<p align="center">
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![SQLite3](https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-  ![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-6A5ACD?style=for-the-badge)
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite3">   \<img src="[https://img.shields.io/badge/MCP-Model_Context_Protocol-6A5ACD?style=for-the-badge](https://img.shields.io/badge/MCP-Model_Context_Protocol-6A5ACD?style=for-the-badge)" alt="MCP"> \</p>
 
 ---
 
@@ -28,11 +22,11 @@ O objetivo é permitir que um agente de Inteligência Artificial interaja com ta
 
 ## 🛠️ Tecnologias utilizadas
 
-| Tecnologia | Descrição |
-|---|---|
-| 🐍 Python | Linguagem utilizada no desenvolvimento. |
-| 🗄️ SQLite3 | Banco de dados para armazenamento das tarefas. |
-| 🤖 MCP | Protocolo de comunicação entre agentes de IA e ferramentas. |
+| Tecnologia  | Descrição                                                   |
+| ----------- | ----------------------------------------------------------- |
+| 🐍 Python   | Linguagem utilizada no desenvolvimento.                     |
+| 🗄️ SQLite3 | Banco de dados para armazenamento das tarefas.              |
+| 🤖 MCP      | Protocolo de comunicação entre agentes de IA e ferramentas. |
 
 ## 💾 Banco de dados
 
@@ -54,6 +48,6 @@ São utilizados recursos como `try`, `except`, `commit()` e `rollback()`, além 
 
 ---
 
-<p align="center">
-  Desenvolvido com 💙, Python e muita dedicação!
-</p>
+\<p align="center">
+&#x20; \<strong>Desenvolvido com 💙, Python e muita dedicação!\</strong>
+\</p>
