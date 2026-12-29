@@ -1,8 +1,15 @@
 # 🚀 Gerenciador de Tarefas com Python e MCP
 
-\<p align="center">   \<strong>Gerenciando tarefas por meio de um agente de Inteligência Artificial.\</strong> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite3">   \<img src="[https://img.shields.io/badge/MCP-Model_Context_Protocol-6A5ACD?style=for-the-badge](https://img.shields.io/badge/MCP-Model_Context_Protocol-6A5ACD?style=for-the-badge)" alt="MCP"> \</p>
+<p align="center">
+  <strong>Gerenciando tarefas por meio de um agente de Inteligência Artificial.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite3">
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-6A5ACD?style=for-the-badge" alt="MCP">
+</p>
 
 ---
 
