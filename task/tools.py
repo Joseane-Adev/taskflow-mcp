@@ -58,9 +58,10 @@ def listar_tarefas() -> list[dict]:
     """
     
     with closing(sqlite3.connect("tarefas.db")) as conexao:
+        conexao.row_factory = sqlite3.Row
         with conexao:
             with closing(conexao.cursor())as cursor:
-                conexao.row_factory = sqlite3.Row
+                
                 try:
                     cursor.execute(
                         "select * from tarefas"
@@ -86,6 +87,7 @@ def listar_tarefas() -> list[dict]:
 #atualizar
 def atualizar_tarefa(id:int, nome_titulo: str, nova_descricao: str) -> str:
 
+    """Atualiza o título e a descrição de uma tarefa existente."""
     with closing(sqlite3.connect("tarefas.db")) as conexao:
             with conexao:
                 with closing(conexao.cursor()) as cursor:
@@ -140,6 +142,7 @@ def deletar_tarefa(id:int) ->str:
 
 #tarefa concluida
 def tarefa_concluida(id: int) -> str:
+    """Atualiza a tarefa para concluida."""
     #procurar a tarefa na lista
     with closing(sqlite3.connect("tarefas.db")) as conexao:
         with conexao:
