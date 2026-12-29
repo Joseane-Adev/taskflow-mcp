@@ -1,47 +1,59 @@
-Gerenciador de Tarefas com Python e MCP
+# 🚀 Gerenciador de Tarefas com Python e MCP
 
-Sobre o projeto
+<p align="center">
+  **Gerenciando tarefas por meio de um agente de Inteligência Artificial.**
+</p>
 
-Este projeto consiste no desenvolvimento de um gerenciador de tarefas utilizando Python, SQLite3 e o Model Context Protocol (MCP).
+<p align="center">
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![SQLite3](https://img.shields.io/badge/SQLite3-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+  ![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-6A5ACD?style=for-the-badge)
+</p>
 
-O objetivo é permitir que um agente de IA interaja com tarefas por meio de ferramentas disponibilizadas pelo servidor MCP.
+---
 
-Funcionalidades
+## 📌 Sobre o projeto
 
-Criar tarefas.
+Este projeto consiste no desenvolvimento de um gerenciador de tarefas utilizando **Python, SQLite3 e Model Context Protocol (MCP)**.
 
-Listar tarefas cadastradas.
+O objetivo é permitir que um agente de Inteligência Artificial interaja com tarefas por meio de ferramentas disponibilizadas pelo servidor MCP.
 
-Atualizar tarefas.
+## ⚙️ Funcionalidades
 
-Excluir tarefas.
+- 📝 Criar tarefas;
+- 📋 Listar tarefas cadastradas;
+- ✏️ Atualizar tarefas;
+- 🗑️ Excluir tarefas;
+- ✅ Marcar tarefas como concluídas.
 
-Marcar tarefas como concluídas.
+## 🛠️ Tecnologias utilizadas
 
-Tecnologias utilizadas
+| Tecnologia | Descrição |
+|---|---|
+| 🐍 Python | Linguagem utilizada no desenvolvimento. |
+| 🗄️ SQLite3 | Banco de dados para armazenamento das tarefas. |
+| 🤖 MCP | Protocolo de comunicação entre agentes de IA e ferramentas. |
 
-Python
+## 💾 Banco de dados
 
-SQLite3
+O projeto utiliza **SQLite3** para armazenar as tarefas de forma persistente, permitindo que as informações permaneçam salvas mesmo após o encerramento do servidor.
 
-Model Context Protocol (MCP)
-
-Banco de dados
-
-O projeto utiliza SQLite3 para armazenar as tarefas de forma persistente.
-
-Tratamento de exceções
+## 🛡️ Tratamento de exceções
 
 As operações com o banco de dados possuem tratamento de exceções para lidar com possíveis erros durante a execução.
 
-Status do projeto
+São utilizados recursos como `try`, `except`, `commit()` e `rollback()`, além do gerenciamento de conexões e cursores.
 
-Em desenvolvimento.
+## 📊 Status do projeto
 
-Próximas etapas
+🚧 **Em desenvolvimento**
 
-Implementação de testes automatizados.
+## 🎯 Próxima etapa
 
-Melhorias na estrutura do projeto.
+- [ ] Implementação de testes automatizados.
 
-Evolução das funcionalidades do servidor MCP.
+---
+
+<p align="center">
+  Desenvolvido com 💙, Python e muita dedicação!
+</p>
