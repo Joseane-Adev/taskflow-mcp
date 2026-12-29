@@ -12,7 +12,7 @@ Este projeto consiste no desenvolvimento de um gerenciador de tarefas utilizando
 
 O objetivo é permitir que um agente de Inteligência Artificial interaja com tarefas por meio de ferramentas disponibilizadas pelo servidor MCP.
 
-## ⚙️ Funcionalidades
+Funcionalidades
 
 - 📝 Criar tarefas;
 - 📋 Listar tarefas cadastradas;
@@ -20,7 +20,7 @@ O objetivo é permitir que um agente de Inteligência Artificial interaja com ta
 - 🗑️ Excluir tarefas;
 - ✅ Marcar tarefas como concluídas.
 
-## 🛠️ Tecnologias utilizadas
+Tecnologias utilizadas
 
 | Tecnologia  | Descrição                                                   |
 | ----------- | ----------------------------------------------------------- |
@@ -32,22 +32,18 @@ O objetivo é permitir que um agente de Inteligência Artificial interaja com ta
 
 O projeto utiliza **SQLite3** para armazenar as tarefas de forma persistente, permitindo que as informações permaneçam salvas mesmo após o encerramento do servidor.
 
-## 🛡️ Tratamento de exceções
+Tratamento de exceções
 
 As operações com o banco de dados possuem tratamento de exceções para lidar com possíveis erros durante a execução.
 
-São utilizados recursos como `try`, `except`, `commit()` e `rollback()`, além do gerenciamento de conexões e cursores.
+Status do projeto
 
-## 📊 Status do projeto
+Em desenvolvimento.
 
-🚧 **Em desenvolvimento**
+Próximas etapas
 
-## 🎯 Próxima etapa
+Implementação de testes automatizados.
 
-- [ ] Implementação de testes automatizados.
+Melhorias na estrutura do projeto.
 
----
-
-\<p align="center">
-&#x20; \<strong>Desenvolvido com 💙, Python e muita dedicação!\</strong>
-\</p>
+Evolução das funcionalidades do servidor MCP.
